@@ -1,0 +1,94 @@
+# ===========================
+# Visual Studio / .NET
+# ===========================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dotCover
+
+# Rider
+.idea/
+
+# ===========================
+# NuGet
+# ===========================
+*.nupkg
+packages/
+*.snupkg
+
+# ===========================
+# Build / Publish
+# ===========================
+publish/
+out/
+*.exe
+*.dll
+*.pdb
+*.app
+*.log
+
+# ===========================
+# Temporary / Cache
+# ===========================
+*.cache
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+*.orig
+
+# ===========================
+# Redis
+# ===========================
+dump.rdb
+appendonly.aof
+redis.conf
+
+# ===========================
+# MongoDB
+# ===========================
+*.lock
+*.wt
+mongod.lock
+dbpath/
+
+# ===========================
+# RabbitMQ
+# ===========================
+rabbitmq.* 
+*.pid
+*.log
+
+# ===========================
+# Serilog
+# ===========================
+logs/
+*.json
+serilog-*.json
+
+# ===========================
+# Environment files
+# ===========================
+.env
+.env.local
+*.secret
+*.local
+
+# ===========================
+# Test / Coverage
+# ===========================
+TestResults/
+*.trx
+*.coverage
+coverage.*
+*.dotCover
+
+# ===========================
+# Misc
+# ===========================
+*.vsix
+*.userprefs
